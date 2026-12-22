@@ -1,5 +1,5 @@
 # robots.txt — Guillermo Represa Coaching
-# https://guillermorepresa.com
+# https://guillermorepresacoachpersonal.vercel.app
 
 # Permitir a todos los crawlers (incluidos los de IA)
 User-agent: *
@@ -7,6 +7,15 @@ Allow: /
 
 # Crawlers de IA — explícitamente permitidos para máxima visibilidad AEO/GEO
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: ClaudeBot
@@ -42,10 +51,8 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-# Bloquear páginas legales del rastreo principal (siguen siendo accesibles vía enlace)
-User-agent: *
-Disallow: /aviso-legal.html
-Disallow: /politica-privacidad.html
+# Las páginas legales y gracias.html llevan <meta name="robots" content="noindex">.
+# No se bloquean aquí para que los buscadores puedan leer esa etiqueta.
 
 # Sitemap
-Sitemap: https://guillermorepresa.com/sitemap.xml
+Sitemap: https://guillermorepresacoachpersonal.vercel.app/sitemap.xml

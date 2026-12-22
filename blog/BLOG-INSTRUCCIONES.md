@@ -9,7 +9,7 @@ Sistema sin frameworks ni backend. Solo HTML estático + JSON + JS ligero.
 - `blog/plantilla-articulo.html` — Template para duplicar al crear un artículo nuevo.
 - `blog/<slug>.html` — Cada artículo es un archivo individual.
 
-Para añadir un artículo solo tocas **dos archivos**: la nueva página HTML y el `posts.json`. No hay que editar `index.html` ni código JavaScript.
+Para añadir un artículo tocas la nueva página HTML y el `posts.json`. Además, copia una tarjeta en la lista estática de `blog/index.html` (dentro de `<main id="blogGrid">`) con los datos del nuevo artículo: es la versión que leen los buscadores y rastreadores de IA que no ejecutan JavaScript. Añade también su URL a `sitemap.xml`. No hay que tocar código JavaScript.
 
 ---
 
