@@ -66,7 +66,7 @@ Añade el bloque de la nueva URL al `sitemap.xml` de la raíz:
 
 ```xml
 <url>
-  <loc>https://guillermorepresa.com/blog/decisiones-postergadas.html</loc>
+  <loc>https://www.guillermorepresacoachpersonal.com/blog/decisiones-postergadas.html</loc>
   <lastmod>2026-06-15</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.8</priority>

@@ -1,5 +1,5 @@
 # robots.txt — Guillermo Represa Coaching
-# https://guillermorepresacoachpersonal.vercel.app
+# https://www.guillermorepresacoachpersonal.com
 
 # Permitir a todos los crawlers (incluidos los de IA)
 User-agent: *
@@ -55,4 +55,4 @@ Allow: /
 # No se bloquean aquí para que los buscadores puedan leer esa etiqueta.
 
 # Sitemap
-Sitemap: https://guillermorepresacoachpersonal.vercel.app/sitemap.xml
+Sitemap: https://www.guillermorepresacoachpersonal.com/sitemap.xml

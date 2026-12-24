@@ -4,19 +4,19 @@
 
   <!-- Home -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://guillermorepresacoachpersonal.vercel.app/guillermo-represa-coach.jpg</image:loc>
+      <image:loc>https://www.guillermorepresacoachpersonal.com/guillermo-represa-coach.jpg</image:loc>
       <image:caption>Guillermo Represa, coach personal humanista</image:caption>
     </image:image>
   </url>
 
   <!-- Blog index -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/blog/</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/blog/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -24,7 +24,7 @@
 
   <!-- Blog post 1: Sobrepensamiento -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/blog/sobrepensamiento-como-salir-del-bucle.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/blog/sobrepensamiento-como-salir-del-bucle.html</loc>
     <lastmod>2026-05-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -32,7 +32,7 @@
 
   <!-- Blog post 2: Autoexigencia -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/blog/autoexigencia-cuando-lo-bien-no-es-suficiente.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/blog/autoexigencia-cuando-lo-bien-no-es-suficiente.html</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -40,7 +40,7 @@
 
   <!-- Blog post 3: Coaching vs psicoterapia -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/blog/coaching-humanista-vs-psicoterapia.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/blog/coaching-humanista-vs-psicoterapia.html</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -48,7 +48,7 @@
 
   <!-- Blog post 4: Primera sesión de coaching -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/blog/primera-sesion-coaching-que-esperar.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/blog/primera-sesion-coaching-que-esperar.html</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -56,7 +56,7 @@
 
   <!-- Blog post 5: Emociones, ansiedad y bloqueo mental -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/blog/emociones-ansiedad-bloqueo-mental.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/blog/emociones-ansiedad-bloqueo-mental.html</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -64,7 +64,7 @@
 
   <!-- Servicio -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/servicio.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/servicio.html</loc>
     <lastmod>2026-05-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -72,7 +72,7 @@
 
   <!-- Acompañamiento en separación y ruptura -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/acompanamiento-separacion.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/acompanamiento-separacion.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -80,7 +80,7 @@
 
   <!-- Dependencia emocional -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/dependencia-emocional.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/dependencia-emocional.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -88,7 +88,7 @@
 
   <!-- Autoestima e inseguridad -->
   <url>
-    <loc>https://guillermorepresacoachpersonal.vercel.app/autoestima-inseguridad.html</loc>
+    <loc>https://www.guillermorepresacoachpersonal.com/autoestima-inseguridad.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path((?!google47d9e682b6d09b04\\.html|BingSiteAuth\\.xml|cf949cd45aa311e7e17bbe2614d4bb6b\\.txt).*)",
+      "has": [{ "type": "host", "value": "guillermorepresacoachpersonal\\.vercel\\.app" }],
+      "destination": "https://www.guillermorepresacoachpersonal.com/:path",
+      "permanent": true
+    }
+  ]
+}

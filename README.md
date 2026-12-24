@@ -2,7 +2,7 @@
 
 Web oficial de Guillermo Represa, coach personal humanista certificado por ASESCO.
 
-🌐 **Producción:** https://guillermorepresacoachpersonal.vercel.app
+🌐 **Producción:** https://www.guillermorepresacoachpersonal.com
 
 ## Stack
 
@@ -56,7 +56,7 @@ El índice del blog (`blog/index.html`) detecta el nuevo post automáticamente �
 
 ## Despliegue
 
-Vercel observa la rama `main`. Cada push despliega automáticamente. URL canónica: `https://guillermorepresa.com` (cuando se conecte el dominio).
+Vercel observa la rama `main`. Cada push despliega automáticamente. URL canónica: `https://www.guillermorepresacoachpersonal.com`.
 
 ## Datos de contacto
 
