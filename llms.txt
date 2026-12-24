@@ -15,6 +15,9 @@
 
 - [Inicio](https://guillermorepresacoachpersonal.vercel.app/): presentación, método, casos de éxito y preguntas frecuentes.
 - [Servicio](https://guillermorepresacoachpersonal.vercel.app/servicio.html): cómo son las sesiones y cómo es un proceso de coaching.
+- [Acompañamiento en separación y ruptura](https://guillermorepresacoachpersonal.vercel.app/acompanamiento-separacion.html): acompañamiento individual cuando una relación termina.
+- [Dependencia emocional](https://guillermorepresacoachpersonal.vercel.app/dependencia-emocional.html): acompañamiento individual para vínculos de los que no se consigue salir.
+- [Autoestima e inseguridad](https://guillermorepresacoachpersonal.vercel.app/autoestima-inseguridad.html): acompañamiento individual para inseguridad y autoexigencia.
 - [Blog](https://guillermorepresacoachpersonal.vercel.app/blog/): artículos sobre coaching humanista.
 
 ## Artículos
