@@ -1,6 +1,6 @@
 # Guillermo Represa · Coach Personal Humanista
 
-Web oficial de Guillermo Represa, coach personal humanista certificado por ASESCO.
+Web oficial de Guillermo Represa, coach personal humanista.
 
 🌐 **Producción:** https://www.guillermorepresacoachpersonal.com
 
@@ -64,7 +64,7 @@ Vercel observa la rama `main`. Cada push despliega automáticamente. URL canóni
 - Email: guillermorepresacoachpersonal@gmail.com
 - Instagram: https://www.instagram.com/guillermorepresacoachpersonal/
 - LinkedIn: https://www.linkedin.com/in/guillermo-represa-coach-personal-4b681b350/
-- Certificación: ASESCO CPS 10326
+- Formación: Experto en Coaching Personal por 5C Asociados, programa acreditado por ASESCO
 
 ## Licencia
 

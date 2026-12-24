@@ -63,7 +63,7 @@
         font-weight="500"
         fill="rgba(250, 250, 247, 0.6)"
         letter-spacing="1">
-    GUILLERMOREPRESA.COM
+    GUILLERMOREPRESACOACHPERSONAL.COM
   </text>
 
   <text x="80" y="580"
@@ -74,7 +74,7 @@
     Sesiones presenciales (Valladolid · Llanes · Madrid) y online
   </text>
 
-  <!-- Sello ASESCO -->
+  <!-- Sello de formación -->
   <g transform="translate(950, 480)">
     <rect x="0" y="0" width="170" height="80" rx="40" fill="rgba(143, 180, 182, 0.15)" stroke="rgba(143, 180, 182, 0.4)" stroke-width="1.5"/>
     <text x="85" y="35"
@@ -84,15 +84,15 @@
           fill="#8fb4b6"
           text-anchor="middle"
           letter-spacing="1.5">
-      CERTIFICADO
+      FORMADO EN
     </text>
     <text x="85" y="58"
           font-family="Fraunces, Georgia, serif"
-          font-size="22"
+          font-size="19"
           font-weight="500"
           fill="#fafaf7"
           text-anchor="middle">
-      ASESCO
+      5C Asociados
     </text>
   </g>
 

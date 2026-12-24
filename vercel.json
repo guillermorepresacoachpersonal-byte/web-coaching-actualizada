@@ -7,5 +7,10 @@
       "destination": "https://www.guillermorepresacoachpersonal.com/:path",
       "permanent": true
     }
+  ],
+  "headers": [
+    { "source": "/blog/plantilla-articulo\\.html", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/blog/BLOG-INSTRUCCIONES\\.md", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] },
+    { "source": "/blog/posts\\.json", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
   ]
 }
